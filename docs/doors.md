@@ -72,7 +72,7 @@ Short names like `lord` and `tw2002` work as well as the full id.
 
 Lantern ships a catalog of about 300 classic doors, built from public door archives
 (The Fool's Quarter BBS and Break Into Chat). Browse it on the
-[website's door catalog](https://blog.chrisbeaver.net/lantern/catalog.html) (searchable,
+[website's door catalog](https://cbcodestudio.github.io/lanternbbs/catalog.html) (searchable,
 filterable, with each door's install command), or from the command line:
 
 ```bash
