@@ -6,15 +6,15 @@
 
 <p align="center">
   <em>A light left on for late-night callers.</em><br>
-  <a href="https://cbcodestudio.github.io/lanternbbs/"><strong>Website &amp; documentation</strong></a>
+  <a href="https://lantern.cbcodestudio.com/"><strong>Website &amp; documentation</strong></a>
   ·
-  <a href="https://cbcodestudio.github.io/lanternbbs/install.html">Install</a>
+  <a href="https://lantern.cbcodestudio.com/install.html">Install</a>
   ·
-  <a href="https://cbcodestudio.github.io/lanternbbs/roadmap.html">Roadmap</a>
+  <a href="https://lantern.cbcodestudio.com/roadmap.html">Roadmap</a>
   ·
-  <a href="https://cbcodestudio.github.io/lanternbbs/doors.html">Doors</a>
+  <a href="https://lantern.cbcodestudio.com/doors.html">Doors</a>
   ·
-  <a href="https://cbcodestudio.github.io/lanternbbs/import.html">Import</a>
+  <a href="https://lantern.cbcodestudio.com/import.html">Import</a>
 </p>
 
 <p align="center">
@@ -60,7 +60,7 @@ syncterm telnet://localhost:2323     # or: ssh -p 2222 new@localhost
 ```
 
 To install it as a service, run `sudo packaging/install.sh`. The
-[install guide](https://cbcodestudio.github.io/lanternbbs/install.html) covers the details.
+[install guide](https://lantern.cbcodestudio.com/install.html) covers the details.
 
 Then add some door games:
 
@@ -70,7 +70,7 @@ sudo -u lantern lantern-server door install lord          # Legend of the Red Dr
 sudo -u lantern lantern-server door add ~/Downloads/mygame.zip   # any door you have, from a file or URL
 ```
 
-The [doors guide](https://cbcodestudio.github.io/lanternbbs/doors.html) covers every way to add one.
+The [doors guide](https://lantern.cbcodestudio.com/doors.html) covers every way to add one.
 
 ## Status
 
@@ -78,12 +78,12 @@ Phases 0–4 are done: reference captures, login, new-user registration and menu
 files, multi-node chat with the sysop console and systemd packaging, and Zmodem transfers with
 native and DOS doors (LORD and Trade Wars 2002 run end to end, two nodes at once). Phase 5 is in
 progress: importing an original Searchlight board works; QWK and FidoNet are next. See the
-[roadmap](https://cbcodestudio.github.io/lanternbbs/roadmap.html).
+[roadmap](https://lantern.cbcodestudio.com/roadmap.html).
 
 ## Contributing
 
 `make check` runs `cargo fmt`, `clippy -D warnings` and the full test suite. Read the
-[design and architecture notes](https://cbcodestudio.github.io/lanternbbs/design.html) before
+[design and architecture notes](https://lantern.cbcodestudio.com/design.html) before
 building a screen.
 
 The website lives in `site/`. To build and preview it locally:
