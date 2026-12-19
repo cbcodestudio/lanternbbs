@@ -21,7 +21,7 @@ import markdown
 
 SITE = Path(__file__).resolve().parent
 ROOT = SITE.parent
-REPO_URL = "https://github.com/chrisbeaver/lantern"
+REPO_URL = "https://github.com/cbcodestudio/lanternbbs"
 BRANCH = "main"
 
 # slug, nav title, source file (relative to repo root), one-line blurb, icon

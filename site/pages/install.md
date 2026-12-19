@@ -9,8 +9,8 @@ You need a stable Rust toolchain (the repo pins the version in `rust-toolchain.t
 for file transfers, `lrzsz`.
 
 ```bash
-git clone https://github.com/chrisbeaver/lantern.git
-cd lantern
+git clone https://github.com/cbcodestudio/lanternbbs.git
+cd lanternbbs
 cargo run -p lantern-server -- --config ./dev/lantern.toml
 ```
 
